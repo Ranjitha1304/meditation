@@ -1,0 +1,55 @@
+{% extends 'mainapp/layout/base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/therapy.css' %}">
+
+<!-- DEE PLUS THERAPY SECTION -->
+<section class="therapy-intro">
+    <h2>DEE PLUS Therapy</h2>
+    <div class="therapy-grid">
+        <div class="therapy-text">
+            <p>
+                Therapy is a process where a person works with a<br>
+                trained professional to explore thoughts, feelings,<br>
+                and behaviors in order to improve mental health,<br>
+                cope with challenges, and promote personal growth.<br>
+                It can include talking, practicing new skills, or using<br>
+                specific techniques to heal, understand oneself better,<br>
+                or manage life more effectively.
+            </p>
+        </div>
+        <div class="therapy-image">
+            <img src="{% static 'images/main1.png' %}" alt="Therapy Image">
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <a href="{% url 'individual_therapy' %}" class="service-card">
+            <img src="{% static 'images/ts1.jpg' %}" alt="Individual Therapy">
+            <p>Individual Therapy</p>
+        </a>
+        <a href="{% url 'couple_therapy' %}" class="service-card">
+            <img src="{% static 'images/ts2.jpeg' %}" alt="Couple Therapy">
+            <p>Couple Therapy</p>
+        </a>
+        <a href="{% url 'family_therapy' %}" class="service-card">
+            <img src="{% static 'images/ts3.jpg' %}" alt="Family Therapy">
+            <p>Family Therapy</p>
+        </a>
+        <a href="{% url 'group_therapy' %}" class="service-card">
+            <img src="{% static 'images/ts4.jpg' %}" alt="Group Therapy">
+            <p>Group Therapy</p>
+        </a>
+        <a href="{% url 'online_therapy' %}" class="service-card">
+            <img src="{% static 'images/ts5.jpg' %}" alt="Online Therapy">
+            <p>Online Therapy</p>
+        </a>
+    </div>
+</section>
+
+{% endblock %}

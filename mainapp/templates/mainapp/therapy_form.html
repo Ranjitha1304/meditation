@@ -1,0 +1,58 @@
+{% extends "mainapp/layout/base.html" %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/therapy_form.css' %}">
+
+<div class="therapy-form-wrapper">
+    <h5 style="text-align: center;">Approach Form
+    </h5>
+
+    {% if submitted %}
+        <div class="success-overlay">
+            <div class="success-box">
+                <img src="{% static 'images/sucess.png' %}" alt="Accepted" class="success-img">
+                <p class="success-title">Your Approach Has been Accepted</p>
+                <p class="success-sub">Complete your Payment Process Quickly</p>
+                <a href="{% url 'payment' %}" class="payment-link">Click Here</a>
+            </div>
+        </div>
+    {% else %}
+        <form method="POST" id="therapyForm" novalidate>
+            {% csrf_token %}
+            <div class="form-row">
+                <div class="form-group">
+                    {{ form.first_name.label_tag }}
+                    {{ form.first_name }}
+                </div>
+                <div class="form-group">
+                    {{ form.last_name.label_tag }}
+                    {{ form.last_name }}
+                </div>
+            </div>
+
+            <div class="form-group">{{ form.mobile.label_tag }} {{ form.mobile }}</div>
+            <div class="form-group">{{ form.email.label_tag }} {{ form.email }}</div>
+            <div class="form-group">{{ form.therapy_days.label_tag }} {{ form.therapy_days }}</div>
+            <div class="form-group">{{ form.family_count.label_tag }} {{ form.family_count }}</div>
+            <div class="form-group">{{ form.address.label_tag }} {{ form.address }}</div>
+            <div class="form-group">{{ form.time_availability.label_tag }} {{ form.time_availability }}</div>
+            <div class="form-group">{{ form.city.label_tag }} {{ form.city }}</div>
+
+            <div class="row">
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    {% endif %}
+
+
+    
+</div>
+
+{% if form.errors %}
+    <div class="error-box">
+        {{ form.errors }}
+    </div>
+{% endif %}
+
+{% endblock %}

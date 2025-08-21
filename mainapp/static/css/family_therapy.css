@@ -1,0 +1,175 @@
+.family-therapy {
+    text-align: center;
+    padding: 30px;
+    background: #fdeaea;
+    font-family: 'Lora', serif !important;
+}
+
+.therapy-heading {
+    font-size: 26px;
+    font-weight: bold;
+    color: #6a1b9a;
+    margin-bottom: 10px;
+}
+
+.therapy-subtext {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+/* Grid */
+.therapy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    justify-items: center;
+    width: 75%;
+    margin: auto;
+}
+
+/* Card */
+.therapy-card {
+    background: #fff;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 9px 4px 0px #a65e5e, 0px 3px 0px #c76a6a; /* right thicker, bottom thinner */
+}
+
+.therapy-card img {
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-bottom: 12px;
+}
+
+.therapy-card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 12px;
+    min-height: 45px;
+    text-align: center;
+}
+
+/* Button */
+.btn-therapy {
+    display: inline-block;
+    background: #6a1b9a;
+    color: #fff;
+    padding: 5px 55px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.btn-therapy:hover {
+    background: #4a1369;
+}
+
+/* Review text */
+.therapy-card p {
+    font-size: 20px;
+    color: #333;
+    margin-top: 5px;
+}
+
+
+
+/* ✅ Mobile (Small screens) */
+@media (min-width: 320px) and (max-width: 767px) {
+    .therapy-grid {
+        grid-template-columns: 1fr; /* 1 column */
+        width: 95%;
+    }
+
+    .therapy-heading {
+        font-size: 22px;
+    }
+
+    .therapy-subtext {
+        font-size: 16px;
+    }
+
+    .therapy-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .therapy-card h3 {
+        font-size: 18px;
+    }
+
+    .btn-therapy {
+        padding: 5px 40px;
+        font-size: 18px;
+    }
+
+    .therapy-card p {
+        font-size: 16px;
+    }
+}
+
+/* ✅ Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .therapy-grid {
+        grid-template-columns: repeat(2, 1fr);
+        width: 90%;
+    }
+
+    .therapy-heading {
+        font-size: 24px;
+    }
+
+    .therapy-subtext {
+        font-size: 18px;
+    }
+
+    .therapy-card h3 {
+        font-size: 19px;
+    }
+
+    .btn-therapy {
+        padding: 5px 50px;
+        font-size: 20px;
+    }
+
+    .therapy-card p {
+        font-size: 18px;
+    }
+}
+
+/* ✅ Small Laptop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+    .therapy-grid {
+        grid-template-columns: repeat(2, 1fr);
+        width: 80%;
+    }
+
+    .therapy-heading {
+        font-size: 26px;
+    }
+
+    .therapy-subtext {
+        font-size: 19px;
+    }
+
+    .therapy-card h3 {
+        font-size: 20px;
+    }
+
+    .btn-therapy {
+        padding: 5px 55px;
+        font-size: 21px;
+    }
+
+    .therapy-card p {
+        font-size: 19px;
+    }
+}

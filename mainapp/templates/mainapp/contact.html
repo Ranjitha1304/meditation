@@ -1,0 +1,73 @@
+{% extends "mainapp/layout/base.html" %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700;800;500&display=swap" rel="stylesheet">
+
+<div class="contact-page">
+
+    <!-- Top Image -->
+    <div class="contact-banner">
+        <img src="{% static 'images/contact1.png' %}" alt="Contact Banner">
+    </div>
+
+    <h2 class="contact-heading">Contact DEE PLUS</h2>
+
+    <div class="contact-container">
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+            <p><b>Address:</b><br>
+            6, Hethendran Street,<br>
+            Kongu Nagar,<br>
+            Karur - 26<br>
+
+            <b>Mobile No:</b> <br>+9532 32556<br>
+            <b>E-Mail Id:</b> <br>deepluslwell@gmail.com</p>
+
+            <p><b>General Enquirers</b><br>
+            Got a general question? <br>Please use this Contact Form to reach out to us.</p>
+
+            <p><b>Feedback</b><br>
+            Do you have something to say about The Guided Meditation Site? Feel free to give us your feedback via this Contact Form.</p>
+
+            <p><b>Opening Time</b><br>
+            Monday - Sunday<br>
+            9.00 AM To 9.00 PM</p>
+        </div>
+
+        <!-- RIGHT SIDE (FORM) -->
+        <div class="contact-right">
+            <form method="POST" novalidate>
+                {% csrf_token %}
+                {{ form.non_field_errors }}
+
+                {{ form.name.errors }}
+                {{ form.name }}
+
+                {{ form.mobile.errors }}
+                {{ form.mobile }}
+
+                {{ form.email.errors }}
+                {{ form.email }}
+
+                {{ form.message.errors }}
+                {{ form.message }}
+
+<div class="captcha-box">
+    <input type="checkbox" id="captcha" name="captcha" required>
+    <label for="captcha">I am Not Robot</label>
+</div>
+
+                <button type="submit" class="btn-submit">Contact Us</button>
+            </form>
+
+            {% if messages %}
+                {% for message in messages %}
+                    <p class="success-msg">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

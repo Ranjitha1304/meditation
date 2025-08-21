@@ -1,0 +1,574 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+* {
+  font-family: 'Roboto', sans-serif !important;
+}
+
+
+
+/* Background color */
+.home-bg {
+  background-color: #fcefee; /* same as full page bg */
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+    width:93%;
+  margin: auto;
+
+  margin-top: 50px;
+}
+.hero-section img {
+  border-radius: 5px;
+}
+.join-btn {
+  position: absolute;
+  bottom: 130px;
+  right: 300px;
+  background-color: rgb(92, 92, 222);
+  color: black;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 5px 50px;
+}
+.join-btn:hover {
+  background-color: navy;
+  color: white;
+}
+
+/* Heading */
+.stands-for {
+  color: white;
+}
+
+/* Meditation Acronym List */
+.meditation-list {
+  font-size: 16px;
+  text-align: center;
+}
+.meditation-list .letter {
+  font-weight: bold;
+  font-size: 20px;
+  margin-right: 8px;
+  color: #701475;
+}
+.meditation-list .word {
+  font-weight: bold;
+  font-size: 20px;
+  color: #701475; 
+}
+.meditation-list small {
+  color: #333;
+  margin-left: 28px;
+  display: block;
+  margin-bottom: 12px;
+    font-size: 20px;
+
+}
+
+/* Divider */
+.divider {
+  border-left: 2px solid #000;
+  height: 100%;
+  margin: 0 auto;
+}
+
+/* Therapy Right */
+.text-purple {
+  color: #701475;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 23px;
+
+}
+
+
+
+
+
+
+/* Green Section */
+
+.green-section {
+  background: url("../images/green_bg.jpg") no-repeat center center/cover;
+  color: #000;
+  width:95%;
+  margin: auto;
+}
+
+.welcome {
+  margin-left: 150px;
+  margin-bottom: 0;
+}
+.green-section .text-purple {
+  color: #701475;
+  text-align: center;
+  margin-top: 2px;
+}
+.team-text {
+  text-align: center;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+
+.team-btn {
+  background-color: rgb(1, 1, 164);
+  color: white;
+  font-weight: bold;
+  padding: 8px 30px;
+  border-radius: 20px;
+}
+
+.team-btn:hover {
+  background-color: #6A0DAD;
+  color: #fff;
+}
+
+/* Stats Section */
+.stats-section {
+  background-color: #468686;
+  width: 95%;
+  margin: auto;
+}
+.stats-section h4 {
+  font-weight: bold;
+}
+
+/* Services */
+.services-section {
+  background-color: #fcefee;
+}
+.service-card {
+  border: none;
+  transition: 0.3s;
+  height: 250px !important;
+  border-radius: 20px;
+}
+
+.service-card img{
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.read-more {
+  color: #B285C0;
+  text-decoration: none;
+}
+.read-more:hover {
+  color: gold;
+}
+
+
+
+
+
+
+
+
+/* old */
+
+
+
+/* Blog Section */
+.blog-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fcefee;
+}
+
+.blog-subtitle {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.blog-title {
+  font-size: 29px;
+  font-weight: bold;
+  color: #a02069;
+  margin-bottom: 40px;
+}
+
+.blog-cards {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.blog-card {
+  background: #d7f7c1;
+  border-radius: 25px;
+  width: 260px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+
+}
+
+.blog-card:nth-child(2) {
+  background:#d7f7c1;
+}
+.blog-card:nth-child(3) {
+  background:#d7f7c1;
+}
+
+.blog-card:nth-child(2) {
+  background:#d7f7c1; 
+}
+
+
+.blog-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.blog-content {
+  padding: 15px;
+    width: 240px;
+
+}
+
+.blog-date {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.blog-content h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.read-more {
+  color: #000;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* FAQs Section */
+.faq-section {
+  background: #fcefee;
+  padding: 0px 20px;
+  width: 80%;
+  margin: auto;
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #a02069;
+  margin-bottom: 40px;
+}
+
+.faq {
+  border-bottom: 1px solid #444;
+  padding: 15px 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 20px;
+
+}
+
+.faq-question span {
+  font-size: 22px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 10px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.faq-answer.open {
+  display: block;
+}
+
+.toggle {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.faq-answer p{
+  font-size: 18px;
+}
+
+
+
+
+
+
+/* ---------- Testimonials Section ---------- */
+.testimonials-section {
+    background: linear-gradient(to bottom, #cff9fe, #bbf892);
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+}
+
+.testimonials-header h4 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: bold;
+}
+.testimonials-header h2 {
+    font-size: 28px;
+    margin: 5px 0 20px;
+    color: purple;
+    font-weight: bold;
+}
+.testimonial-avatar img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    float: right;
+    position: relative;
+    top:-80px;
+    right:80px;
+}
+
+.testimonials-slider {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.testimonial {
+    display: none;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.testimonial.active {
+    display: block;
+}
+
+.testi-prev, .testi-next {
+    position: absolute;
+    top: 50%;
+    background: none;
+    border: none;
+    font-size: 50px;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+.testi-prev { left: 10px; }
+.testi-next { right: 10px; }
+
+.testi-indicators {
+    margin-top: 20px;
+}
+.testi-indicators .dot {
+    height: 15px;
+    width: 70px;
+    margin: 0 5px;
+    background: #ddd;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.testi-indicators .dot.active {
+    background: rgb(137, 10, 222);
+}
+
+.testimonial p {
+  padding: 20px;
+}
+.testimonial-avatar img {
+    display: none;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.testimonial-avatar img.active {
+    display: block;
+}
+
+
+/* ---------- Team Section ---------- */
+.team-section {
+    padding: 50px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.team-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.team-header h5 { margin: 0; font-size: 22px; }
+.team-header h2 { margin: 5px 0; font-size: 26px; color: purple; }
+.team-nav button {
+    background: #d7f7c1;
+    border: none;
+    border-radius: 50%;
+    font-size: 40px;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.team-nav {
+  float: right;
+  position: relative;
+  right:-350px;
+}
+
+.team-next {
+  margin-left: 30px;
+}
+
+.team-slider {
+    display: flex;
+    overflow: hidden;
+    max-width: 1170px;
+    margin: 30px auto;
+    gap: 55px;
+}
+.team-card {
+    min-width: 220px;
+    margin: 0 10px;
+    background: #d7f7c1;
+    border-radius: 10px;
+    /* padding: 15px; */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.team-card img {
+    width: 100%;
+    border-radius: 20px;
+    height: 200px;
+    object-fit: cover;
+}
+.team-card h3 { 
+  margin: 10px 0 5px; 
+  font-size: 21px;
+  font-weight: bold; 
+}
+.team-card p { 
+  font-size: 18px; 
+  text-align: center;
+  margin-top: 10px;
+}
+
+.team-indicators {
+    margin-top: 15px;
+}
+.team-indicators .dot {
+    height: 10px;
+    width: 50px;
+    margin: 0 5px;
+    background: #ddd;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.team-indicators .dot.active {
+    background: purple;
+}
+
+
+/* Mobile */
+@media (min-width: 320px) and (max-width: 767px) {
+  .join-btn {
+    bottom: 10px;
+    right: 20px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+  .divider {
+    display: none;
+  }
+  .meditation-list {
+    text-align: center;
+  }
+
+
+    .green-section .row {
+    text-align: center;
+  }
+  .stats-section .col-6 {
+    margin-bottom: 15px;
+  }
+  .services-section .row {
+    text-align: center;
+  }
+
+    .team-slider { flex-wrap: nowrap; }
+    .team-card { min-width: 80%; margin: 0 auto; }
+
+
+    .blog-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .blog-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .meditation-list {
+    font-size: 15px;
+  }
+  .divider {
+    margin: 20px auto;
+  }
+
+  .stats-section h4 {
+    font-size: 22px;
+  }
+  .service-card h6 {
+    font-size: 14px;
+  }
+
+      .team-card { min-width: 40%; }
+
+}
+
+/* Small Desktop */
+@media (min-width: 1024px) and (max-width: 1300px) {
+  .meditation-list {
+    font-size: 16px;
+  }
+
+    .stats-section h4 {
+    font-size: 24px;
+  }
+  .service-card h6 {
+    font-size: 16px;
+  }
+
+      .team-card { min-width: 22%; }
+
+
+}

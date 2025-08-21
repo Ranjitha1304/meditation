@@ -1,0 +1,124 @@
+{% extends 'mainapp/layout/base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/trial.css' %}">
+
+<div class="trial-page">
+    <h2 class="page-heading">Your Free Trial</h2>
+
+    <!-- Meditation Card 1 -->
+    <div class="trial-card">
+        <div class="trial-left">
+            <video controls>
+                <source src="{% static 'videos/video1.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="trial-right">
+            <p class="author">Pascal Auclair</p>
+            <h3 class="title">Rediscover the Familiar</h3>
+            <p class="desc">This is the first time you’ve ever been here, now. Pascal invites you to discover the vivid and mysterious experience of this new moment.</p>
+            
+            <!-- Timeline -->
+            <div class="timeline">
+                <span class="time">0:00</span>
+                <input type="range" min="0" max="300" value="0" class="progress">
+                <span class="time">5:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Meditation Card 2 -->
+    <div class="trial-card">
+        <div class="trial-left">
+            <video controls>
+                <source src="{% static 'videos/video2.mp4' %}" type="video/mp4">
+            </video>
+        </div>
+        <div class="trial-right">
+            <p class="author">Alexis Santos</p>
+            <h3 class="title">Natural mindful walking meditation</h3>
+            <p class="desc">Taking a relaxed walk mindfully will soothe the nervous system, get you outside, and can refresh you mentally when you’re feeling low or off.</p>
+            
+            <!-- Timeline -->
+            <div class="timeline">
+                <span class="time">0:00</span>
+                <input type="range" min="0" max="720" value="0" class="progress">
+                <span class="time">12:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Meditation Card 3 -->
+    <div class="trial-card">
+        <div class="trial-left">
+            <video controls>
+                <source src="{% static 'videos/video3.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="trial-right">
+            <p class="author">Pascal Auclair</p>
+            <h3 class="title">Rediscover the Familiar</h3>
+            <p class="desc">This is the first time you’ve ever been here, now. Pascal invites you to discover the vivid and mysterious experience of this new moment.</p>
+            
+            <!-- Timeline -->
+            <div class="timeline">
+                <span class="time">0:00</span>
+                <input type="range" min="0" max="300" value="0" class="progress">
+                <span class="time">5:00</span>
+            </div>
+        </div>
+    </div>
+
+        <!-- Meditation Card 4 -->
+    <div class="trial-card">
+        <div class="trial-left">
+            <video controls>
+                <source src="{% static 'videos/videoo.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="trial-right">
+            <p class="author">Pascal Auclair</p>
+            <h3 class="title">Rediscover the Familiar</h3>
+            <p class="desc">This is the first time you’ve ever been here, now. Pascal invites you to discover the vivid and mysterious experience of this new moment.</p>
+            
+            <!-- Timeline -->
+            <div class="timeline">
+                <span class="time">0:00</span>
+                <input type="range" min="0" max="300" value="0" class="progress">
+                <span class="time">5:00</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Meditation Card 5 -->
+    <div class="trial-card">
+        <div class="trial-left">
+            <video controls>
+                <source src="{% static 'videos/video5.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="trial-right">
+            <p class="author">Pascal Auclair</p>
+            <h3 class="title">Rediscover the Familiar</h3>
+            <p class="desc">This is the first time you’ve ever been here, now. Pascal invites you to discover the vivid and mysterious experience of this new moment.</p>
+            
+            <!-- Timeline -->
+            <div class="timeline">
+                <span class="time">0:00</span>
+                <input type="range" min="0" max="300" value="0" class="progress">
+                <span class="time">5:00</span>
+            </div>
+        </div>
+    </div>
+
+
+
+</div>
+
+{% endblock %}

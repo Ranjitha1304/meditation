@@ -1,0 +1,101 @@
+.payment-card {
+    /* background: #d8b9e6; same bg color */
+    border-radius: 40px;
+    padding: 30px 0;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    /* margin-bottom: 30px; */
+    color: #4a154b;
+}
+
+.payment-details p {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+    font-size: 16px;
+    padding:0 10px;
+
+}
+
+.payment-details {
+    padding: 20px;
+    border-radius:40px;
+    background: #e4caf1; 
+    width:32%;
+    margin: auto;
+}
+
+.payment-details .total {
+    font-weight: bold;
+}
+
+.confirm-payment img {
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    border-radius: 40px;
+    margin-top: 0;
+}
+
+.overlay {
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.overlay img {
+    width: 300px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+
+/* 📱 Mobile devices */
+@media (min-width: 320px) and (max-width: 767px) {
+    .payment-details {
+        width: 90%;
+        font-size: 14px;
+    }
+    .payment-details p {
+        font-size: 14px;
+    }
+    .overlay img {
+        width: 200px;
+    }
+}
+
+/* 📟 Tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .payment-details {
+        width: 60%;
+        font-size: 15px;
+    }
+    .payment-details p {
+        font-size: 15px;
+    }
+    .overlay img {
+        width: 250px;
+    }
+}
+
+/* 💻 Medium Desktops */
+@media (min-width: 1024px) and (max-width: 1300px) {
+    .payment-details {
+        width: 45%;
+    }
+}

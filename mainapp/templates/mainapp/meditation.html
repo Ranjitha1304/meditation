@@ -1,0 +1,68 @@
+{% extends 'mainapp/layout/base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/meditation.css' %}">
+
+<div class="meditation-page">
+    <h5 class="heading">Meditation</h5>
+    <!-- Top Free Trial Button -->
+    <div class="top-btn">
+        <a href="{% url 'trial' %}" class="btn-trial">Start Your Free Trial</a>
+    </div>
+
+    <!-- Meditation Section -->
+    <div class="meditation-section">
+        <!-- Left Content -->
+        <div class="meditation-left">
+            <p class="featured">Featured Meditation</p>
+            <h2 class="title">Sleep Meditation</h2>
+
+
+            <!-- Bottom Free Trial Button -->
+            <div class="bottom-btn">
+                <a href="{% url 'trial' %}" class="btn-trial">Start Your Free Trial</a>
+            </div>
+
+        </div>
+
+        <!-- Right Video -->
+        <div class="meditation-right">
+            <div class="video-card">
+                <video controls>
+                    <source src="{% static 'videos/video6.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <!-- <img src="{% static 'images/meditation-sample.jpg' %}" alt="Meditation Video">
+                <div class="play-btn">▶</div>
+                <div class="video-footer">
+                    <p>Soothe Anxiety to Sleep</p>
+                    <div class="progress-bar">
+                        <span>0:00</span>
+                        <span>30:00</span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Daily Themes -->
+    <div class="daily-themes">
+        <h3><strong>Daily Themes (5–10 minutes each)</strong></h3>
+        <p><strong>Day 1 – Gratitude</strong><br>Focus on 3 things you’re thankful for. Feel the warmth they bring.</p>
+        <p><strong>Day 2 – Loving-Kindness</strong><br>Silently repeat: “May I be happy. May others be happy.”</p>
+        <p><strong>Day 3 – Present Moment Joy</strong><br>Mindfully notice small joys—breath, light, sound—with full
+            attention.</p>
+        <p><strong>Day 4 – Smile Meditation</strong><br>Gently smile while breathing slowly. Let the feeling of ease
+            spread.</p>
+        <p><strong>Day 5 – Positive Memories</strong><br>Recall a joyful moment. Re-experience it with all your senses.
+        </p>
+        <p><strong>Day 6 – Self-Compassion</strong><br>Send kindness to yourself. Affirm: “I am enough. I deserve joy.”
+        </p>
+        <p><strong>Day 7 – Intentional Joy</strong><br>Visualize a joyful life. Imagine waking up smiling, living
+            freely.</p>
+    </div>
+
+</div>
+{% endblock %}

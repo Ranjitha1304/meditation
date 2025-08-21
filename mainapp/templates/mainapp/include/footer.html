@@ -1,0 +1,55 @@
+   <!-- FOOTER -->
+
+
+{% load static %}
+
+  <footer class="footer mt-5">
+    <div class="container py-4 pb-0">
+      <div class="row text-white">
+        <!-- Left -->
+        <div class="col-md-2">
+          <img src="{% static 'images/footerlogo.png' %}" alt="Logo" class="mb-2"><br>
+          <!-- <span class="fw-bold">DEE<br>PLUS</span> -->
+        </div>
+
+        <!-- Center Links -->
+        <div class="col-md-2">
+          <h6>Menu</h6>
+          <ul class="list-unstyled">
+            <li><a href="{% url 'therapy' %}" class="footer-link">Happiness Week</a></li>
+            <li><a href="{% url 'about' %}" class="footer-link">About Us</a></li>
+            <li><a href="{% url 'contact' %}" class="footer-link">Contact Us</a></li>
+            <li><a href="{% url 'home' %}" class="footer-link">Course</a></li>
+            <li><a href="{% url 'meditation' %}" class="footer-link">Meditation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Partnership</a></li>
+          </ul>
+        </div>
+
+        <!-- Opening Time -->
+        <div class="col-md-3">
+          <h6>Opening Time</h6>
+          <p>Monday - Sunday<br>9.00 AM To 9.00 PM</p>
+          <img src="{% static 'images/footersmall.png' %}" width="150">
+        </div>
+
+        <div class="col-md-3">
+          <p class="mt-2"><i class="bx bx-map"></i> Contact: <br> 
+            <span class="address-footer">6, Hethendran Street,</span><br>
+            <span class="address-footer">Kongu Nagar</span><br> 
+            <span class="address-footer">Karur - 26</span><br>
+            <i class="bx bx-phone"></i> +9532 32556<br>
+            <i class="bx bx-envelope"></i> deepluswell@gmail.com
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>

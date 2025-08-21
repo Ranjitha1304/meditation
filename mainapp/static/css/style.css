@@ -1,0 +1,115 @@
+body {
+  font-family: 'Roboto', sans-serif !important;
+  background-color: #fcefee;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: #B285C0;
+  border-radius: 40px;
+  margin: 10px;
+  padding: 20px auto;
+}
+.navbar .nav-link {
+  color: white;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+.navbar-nav {
+  gap: 40px;
+  margin-left: 20px !important;
+  margin-right: 200px !important;
+}
+
+.navbar .nav-link:hover {
+  color: gold;
+}
+.navbar .nav-link.active {
+  color: #7b388a;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  background-color: #B285C0;
+  border-radius: 50px;
+  margin: 10px;
+}
+.footer .footer-link {
+  color: white;
+  text-decoration: none;
+}
+.footer .footer-link:hover {
+  color: gold;
+}
+
+.address-footer {
+  margin-left: 20px;
+}
+
+/* Search */
+.search-box {
+  border-radius: 20px;
+  padding-left: 10px;
+}
+
+.icon-btn {
+  border: none;
+  background: none;
+  color: white;       /* white icon (match navbar) */
+  font-size: 1.3rem;  /* adjust size */
+  padding: 0;         /* remove extra space */
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  color: #ccc; /* subtle hover effect */
+}
+
+/* Search box inside dark navbar */
+.search-box {
+  background-color: transparent;  /* match navbar background */
+  border: 1px solid #ccc;        /* subtle border */
+  color: white;                  /* white text */
+}
+
+.search-box::placeholder {
+  color: #bbb;   /* light grey placeholder */
+}
+
+.search-box:focus {
+  background-color: transparent;
+  border-color: #fff;  /* highlight border on focus */
+  box-shadow: none;    /* remove bootstrap blue glow */
+  color: white;
+}
+
+/* Responsive */
+@media (min-width: 320px) and (max-width: 767px) {
+  .navbar .nav-link {
+    text-align: center;
+  }
+  
+.container-fluid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+  .footer {
+    text-align: center;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .navbar-nav {
+    gap: 10px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1300px) {
+  .navbar-nav {
+    gap: 20px;
+  }
+}

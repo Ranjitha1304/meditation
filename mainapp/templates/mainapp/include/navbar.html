@@ -1,0 +1,44 @@
+<!-- NAVBAR -->
+ {% load static %}
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container-fluid">
+    <!-- Left Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="{% url 'home' %}">
+      <img src="{% static 'images/navbarlogo.png' %}" alt="Logo" class="me-2">
+      <!-- <span class="fw-bold">DEE <br> PLUS</span> -->
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}" href="{% url 'home' %}">Home</a></li>
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'therapy' %}active{% endif %}" href="{% url 'therapy' %}">Therapy</a></li>
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}" href="{% url 'about' %}">About Us</a></li>
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'meditation' %}active{% endif %}" href="{% url 'meditation' %}">Meditation</a></li>
+        <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}" href="{% url 'contact' %}">Contact Us</a></li>
+      </ul>
+
+      <!-- Right Side -->
+      <form class="d-flex me-3" method="get" action="{% url 'search' %}">
+        <input class="form-control me-2 search-box" type="search" name="q" placeholder="Search..." aria-label="Search">
+        <button type="submit" class="icon-btn"><i class='bx bx-search'></i></button>
+      </form>
+      <a href="{% url 'login' %}" class="icon-btn"><i class='bx bx-user'></i></a>
+    </div>
+  </div>
+
+
+  {% if messages %}
+  <div class="messages">
+    {% for message in messages %}
+      <p class="{{ message.tags }}">{{ message }}</p>
+    {% endfor %}
+  </div>
+{% endif %}
+
+</nav>

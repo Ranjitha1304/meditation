@@ -1,0 +1,71 @@
+{% extends "mainapp/layout/base.html" %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/family_therapy.css' %}">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700;800;500&display=swap" rel="stylesheet">
+
+<div class="family-therapy">
+
+    <!-- Heading -->
+    <h2 class="therapy-heading">Online Therapy</h2>
+    <p class="therapy-subtext">
+        Family issues can be one of the biggest mental health stressors in a person's life. <br>
+        Seeking help through family therapy can be an important step toward <br>
+        healing for you and your loved ones.
+    </p>
+
+    <!-- Card Grid -->
+    <div class="therapy-grid">
+
+        <!-- CARD 1 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f1.jpg' %}" alt="Therapy Image">
+            <h3>Understanding ‘Family Of Origin‘ <br>Work in Therapy</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Rotary- LCP</p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f2.jpg' %}" alt="Therapy Image">
+            <h3>How structural Family Therapy Works</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Carno- MD</p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f3.jpg' %}" alt="Therapy Image">
+            <h3>What to Know About Internal Family <br>System (IFS) Therapy</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Rotary- MD</p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f4.jpg' %}" alt="Therapy Image">
+            <h3>What is Filial Therapy?</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Rotary- LCP</p>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f5.jpg' %}" alt="Therapy Image">
+            <h3>Parent - Child Interaction Therapy</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Rotarty- LCP</p>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="therapy-card">
+            <img src="{% static 'images/f6.jpg' %}" alt="Therapy Image">
+            <h3>How to Mentally Prepare for Motherhood, <br> Acording to Parenting Coach</h3>
+            <a href="{% url 'therapy_form' %}" class="btn-therapy">I Get This</a>
+            <p>Medically reviewed By Rotary- LCP</p>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

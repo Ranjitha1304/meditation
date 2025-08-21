@@ -1,0 +1,116 @@
+/* Therapy Page Styles */
+.therapy-intro {
+    background: #fdeef2;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.therapy-intro h2 {
+    font-size: 28px;
+    color: #7a1e68;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.therapy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.therapy-text p {
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    color: #222;
+}
+
+.therapy-image img {
+    width: 85%;
+    border-radius: 15px;
+}
+
+/* Services Section */
+.services {
+    background: #fdeef2;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.services h2 {
+    color: #7a1e68;
+    font-size: 26px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.service-card {
+    flex: 0 1 250px;
+    max-width: 280px;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+}
+
+.service-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 40px 0px 40px 0px;
+
+    /* two shadows: black + red */
+    box-shadow: 
+        6px 6px 12px rgba(0, 0, 0, 0.25),   /* soft drop shadow */
+        12px 12px 12px rgba(255, 0, 0, 0.2);  /* subtle red glow */
+        
+    transition: transform 0.3s ease-in-out;
+    border-right: 7px solid brown;
+    border-bottom: 4px solid brown;
+}
+
+.service-card img:hover {
+    transform: scale(1.03);
+}
+
+.service-card p {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* ================= MEDIA QUERIES ================= */
+@media (min-width: 320px) and (max-width: 767px) {
+    .therapy-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .therapy-image img {
+        width: 90%;
+        margin: 0 auto;
+    }
+    .service-card img {
+        height: 160px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .therapy-grid {
+        grid-template-columns: 1fr;
+    }
+    .therapy-text p {
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1300px) {
+    .therapy-text p {
+        font-size: 16px;
+    }
+}

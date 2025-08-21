@@ -1,0 +1,305 @@
+.contact-page {
+    background: #fceeee;
+    padding: 20px;
+    font-family: 'Lora', serif !important;
+
+}
+
+.contact-banner img {
+    /* width: 100%;
+    height: auto; */
+    border-radius: 5px;
+}
+
+.contact-banner {
+    width:60%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.contact-heading {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    width:80%;
+    margin: auto;
+}
+
+.contact-left {
+    width: 45%;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.contact-right {
+    width: 45%;
+}
+
+b {
+    font-size: 22px;
+}
+
+.contact-right input,
+.contact-right textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.captcha-box {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-submit {
+    width: 100%;
+    background: purple;
+    color: #fff;
+    padding: 5px 15px;
+    border: 1ps solid black;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background: #4a1369;
+}
+
+.success-msg {
+    margin-top: 10px;
+    color: green;
+    font-weight: bold;
+}
+
+
+/* 1. Placeholder font size */
+.contact-right input::placeholder,
+.contact-right textarea::placeholder {
+    font-size: 20px;   /* adjust as needed */
+    color: black;
+}
+
+/* 2. Custom checkbox container */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #333;
+    border-radius: 4px;
+    padding: 8px 10px;
+    margin: 12px 0;
+    width: fit-content;
+    background: #fff;
+}
+
+/* Hide default checkbox */
+.captcha-box input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #333;
+    border-radius: 3px;
+    margin-right: 8px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Custom tick when checked */
+.captcha-box input[type="checkbox"]:checked::after {
+    content: "✓";
+    position: absolute;
+    top: -2px;
+    left: 2px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Label "I am not robot" */
+.captcha-box label {
+    font-size: 15px;
+    color: #000;
+    cursor: pointer;
+}
+
+
+/* Inner checkbox */
+.captcha-box input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #333;   /* first border */
+    border-radius: 3px;
+    margin-right: 10px;
+    cursor: pointer;
+    position: relative;
+    background: #fff;
+
+    /* Second border effect */
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #333;
+}
+
+/* Custom tick mark */
+.captcha-box input[type="checkbox"]:checked::after {
+    content: "✓";
+    position: absolute;
+    top: -2px;
+    left: 3px;
+    font-size: 18px;
+    color: #333;
+}
+
+
+/* Outer container box (around checkbox + label) */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #333;   /* outer border */
+    border-radius: 0;         /* remove rounded corners */
+    padding: 10px 15px;
+    margin: 12px 0;
+    width: fit-content;
+    background: #fff;
+}
+
+/* Inner checkbox (double border, thicker) */
+.captcha-box input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #000;   /* thicker inner border */
+    margin-right: 10px;
+    cursor: pointer;
+    position: relative;
+    background: #fff;
+
+    /* second outer border for double effect */
+    box-shadow: 0 0 0 2px #fff, 0 0 0 5px #000;
+}
+
+/* Custom tick */
+.captcha-box input[type="checkbox"]:checked::after {
+    content: "✓";
+    position: absolute;
+    top: -3px;
+    left: 3px;
+    font-size: 18px;
+    color: #000;
+}
+
+/* Label */
+.captcha-box label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #000;
+    cursor: pointer;
+}
+
+
+
+/* ✅ Mobile devices */
+@media (min-width: 320px) and (max-width: 480px) {
+    .contact-banner {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .contact-heading {
+        font-size: 20px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .contact-left, 
+    .contact-right {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    b {
+        font-size: 18px;
+    }
+
+    .contact-right input,
+    .contact-right textarea {
+        font-size: 16px;
+    }
+
+    .btn-submit {
+        font-size: 16px;
+        padding: 8px;
+    }
+}
+
+/* ✅ Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+    .contact-banner {
+        width: 80%;
+    }
+
+    .contact-heading {
+        font-size: 24px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .contact-left, 
+    .contact-right {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .btn-submit {
+        font-size: 18px;
+        padding: 10px;
+    }
+}
+
+/* ✅ Small Laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .contact-banner {
+        width: 70%;
+    }
+
+    .contact-heading {
+        font-size: 26px;
+    }
+
+    .contact-container {
+        width: 90%;
+    }
+
+    .contact-left {
+        font-size: 18px;
+    }
+}
+
+/*  Large Screens */
+@media (min-width: 1025px) {
+    .contact-container {
+        width: 80%;
+    }
+}

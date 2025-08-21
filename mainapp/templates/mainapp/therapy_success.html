@@ -1,0 +1,10 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/therapy.css' %}">
+
+<div class="success-box">
+    <img src="{% static 'images/accept.png' %}" alt="Success">
+    <h2>Form Submitted Successfully!</h2>
+    <p>Thank you for registering for Therapy. We will contact you soon.</p>
+    <a href="{% url 'therapy' %}" class="back-link">← Back to Therapy Form</a>
+</div>

@@ -1,0 +1,131 @@
+.trial-page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+.page-heading {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.trial-card {
+    display: flex;
+    align-items: flex-start;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.trial-left {
+    flex: 1;
+    max-width: 250px;
+}
+
+.trial-left video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.trial-right {
+    flex: 2;
+    padding-left: 20px;
+}
+
+.trial-right .author {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.trial-right .title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.trial-right .desc {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.timeline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.timeline .time {
+    font-size: 13px;
+    color: #333;
+}
+
+.timeline .progress {
+    flex: 1;
+    height: 4px;
+    cursor: pointer;
+}
+
+/* Responsive */
+/* ✅ Mobile (320px - 767px) */
+@media (min-width: 320px) and (max-width: 767px) {
+    .trial-card {
+        flex-direction: column;
+    }
+    .trial-left {
+        max-width: 100%;
+    }
+    .trial-right {
+        padding-left: 0;
+        margin-top: 15px;
+    }
+    .page-heading {
+        font-size: 22px;
+    }
+    .trial-right .title {
+        font-size: 18px;
+    }
+    .trial-right .desc {
+        font-size: 14px;
+    }
+}
+
+/* ✅ Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .trial-page {
+        max-width: 95%;
+    }
+    .trial-card {
+        flex-direction: row;
+    }
+    .trial-left {
+        max-width: 220px;
+    }
+    .trial-right .title {
+        font-size: 19px;
+    }
+    .trial-right .desc {
+        font-size: 15px;
+    }
+}
+
+/* ✅ Small Laptop (1024px - 1300px) */
+@media (min-width: 1024px) and (max-width: 1300px) {
+    .trial-page {
+        max-width: 1000px;
+    }
+    .trial-left {
+        max-width: 240px;
+    }
+    .trial-right .title {
+        font-size: 20px;
+    }
+    .trial-right .desc {
+        font-size: 16px;
+    }
+}

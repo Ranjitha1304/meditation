@@ -1,0 +1,45 @@
+{% extends 'mainapp/layout/base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/payment.css' %}">
+
+<div class="payment-card">
+
+    <div class="payment-details">
+            <h5 class="section-title" style="margin-bottom: 20px;">Payment Details</h5>
+
+        <p><span>Therapist Fee Per Session</span><span>Rs.{{ fee_per_session }}.00</span></p>
+        <p><span>No. of Sessions {{ no_of_days }}</span><span>Rs.{{ session_total }}.00</span></p>
+        <p><span>Vehicle Fees</span><span>Rs.{{ vehicle_fee }}.00</span></p>
+        <p><span>Counselling Fees</span><span>Rs.{{ counselling_fee }}.00</span></p>
+        <p class="total"><span>Total</span><span>Rs.{{ total }}.00</span></p>
+    </div>
+</div>
+
+
+<h5 class="section-title">Payment Method</h5>
+<div class="payment-card">
+    <!-- <div class="payment-options">
+        <img src="{% static 'images/payamethod.png' %}" alt="Payment Options">
+    </div> -->
+    <div class="confirm-payment">
+        <img src="{% static 'images/paymethod.png' %}" id="confirmBtn" alt="Confirm Payment">
+    </div>
+</div>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay hidden">
+    <img src="{% static 'images/final.png' %}" alt="Success">
+</div>
+
+<script>
+    document.getElementById("confirmBtn").addEventListener("click", function () {
+        const overlay = document.getElementById("overlay");
+        overlay.classList.remove("hidden");
+        setTimeout(() => {
+            window.location.href = "{% url 'home' %}"; // redirect home
+        }, 2000);
+    });
+</script>
+{% endblock %}

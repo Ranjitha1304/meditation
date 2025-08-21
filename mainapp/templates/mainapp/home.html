@@ -1,0 +1,443 @@
+{% extends 'mainapp/layout/base.html' %}
+{% load static %}
+{% block content %}
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+<link href="{% static 'css/home.css' %}" rel="stylesheet">
+
+
+<!-- SECTION 1: Banner Image with Button -->
+<div class="hero-section position-relative">
+  <img src="{% static 'images/home_banner.jpg' %}" alt="Meditation" class="img-fluid w-100">
+  <a href="{% url 'therapy' %}" class="btn join-btn">Join Now</a>
+</div>
+
+<!-- SECTION 2: What DEE PLUS Stands For -->
+<div class="container-fluid home-bg py-5">
+  <div class="container">
+    <h3 class="text-center fw-bold mb-5" style="color: #6c0171;">
+      What DEE PLUS <span class="stands-for">Stands For</span>
+    </h3>
+
+    <div class="row">
+      <!-- Left Column -->
+      <div class="col-lg-6 col-md-12">
+        <ul class="list-unstyled meditation-list">
+          <li><span class="letter">M</span> <span class="word">Mindfulness</span><br><small>Being aware of the
+              present</small></li>
+          <li><span class="letter">E</span> <span class="word">Equanimity</span><br><small>Calm and balanced
+              emotions</small></li>
+          <li><span class="letter">D</span> <span class="word">Discipline</span><br><small>Consistency in
+              practice</small></li>
+          <li><span class="letter">I</span> <span class="word">Inner Peace</span><br><small>A state of deep
+              tranquility</small></li>
+          <li><span class="letter">T</span> <span class="word">Tranquility</span><br><small>Soothe the restless
+              mind</small></li>
+          <li><span class="letter">A</span> <span class="word">Awareness</span><br><small>Conscious observation without
+              reaction</small></li>
+          <li><span class="letter">T</span> <span class="word">Transformation</span><br><small>Gradual personal
+              growth</small></li>
+          <li><span class="letter">I</span> <span class="word">Intention</span><br><small>Clarity of purpose</small>
+          </li>
+          <li><span class="letter">O</span> <span class="word">Observation</span><br><small>Watching thoughts without
+              control</small></li>
+          <li><span class="letter">N</span> <span class="word">Now</span><br><small>Anchoring yourself in the present
+              moment</small></li>
+        </ul>
+      </div>
+
+      <!-- Divider Line -->
+      <div class="col-lg-1 d-none d-lg-block">
+        <div class="divider"></div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-5 col-md-12 text-center">
+        <img src="{% static 'images/med_right.png' %}" alt="Meditation Illustration" class="img-fluid mb-3">
+        <h5 class="text-purple fw-bold">In Therapy Helps With</h5>
+        <p style="font-size: 18px;">Reducing stress and anxiety<br>
+          Enhancing focus and clarity<br>
+          Improving emotional regulation<br>
+          Promoting self-awareness</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<!-- SECTION 3: Green Background with Content -->
+<div class="green-section py-5">
+  <div class="container">
+    <div class="row ">
+      <!-- Left Image -->
+      <div class="col-lg-6 mb-3">
+        <img src="{% static 'images/teamleft.jpg' %}" alt="Therapy" class="img-fluid rounded">
+      </div>
+      <!-- Right Content -->
+      <div class="col-lg-6 text-dark">
+        <p class="fw-bold welcome">Welcome To</p>
+        <h3 class="fw-bold text-purple">Private Psychiatry <br>& Therapy Clinic</h3>
+        <p class="team-text">
+          A specialized healthcare facility offering confidential, personalized mental health services,
+          including<br> psychiatric evaluations, medication management,<br> and psychotherapy.
+          Designed to provide discreet, compassionate care for individuals seeking support
+          for emotional, behavioral, or psychological challenges.
+        </p>
+        <div class="text-center">
+          <a href="{% url 'about' %}" class="btn team-btn">Meet Our Team</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 4: Stats Section -->
+<div class="stats-section py-4">
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-6 col-md-3">
+        <h4>1586</h4>
+        <p>Session Per Year</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h4>20</h4>
+        <p>Year Experience</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h4>5000+</h4>
+        <p>Successful Therapy</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h4>18</h4>
+        <p>Specialist in Our team</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 5: Our Services -->
+<div class="services-section py-5">
+  <div class="container">
+    <h3 class="text-center text-purple fw-bold mb-4">Our Services</h3>
+    <div class="row g-4">
+      <!-- Service Card 1 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'individual_therapy' %}">
+          <img src="{% static 'images/s1.png' %}" class="card-img-top" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'couple_therapy' %}">
+          <img src="{% static 'images/ser1.jpg' %}" class="card-img-top h-100" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'couple_therapy' %}">
+          <img src="{% static 'images/s2.png' %}" class="card-img-top" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'group_therapy' %}">
+          <img src="{% static 'images/s3.png' %}" class="card-img-top" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 5 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'group_therapy' %}">
+          <img src="{% static 'images/ser2.jpg' %}" class="card-img-top h-100" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 6 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'family_therapy' %}">
+          <img src="{% static 'images/s4.png' %}" class="card-img-top" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 7 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'family_therapy' %}">
+          <img src="{% static 'images/ser3.jpg' %}" class="card-img-top h-100" alt="Service">
+          </a>
+        </div>
+      </div>
+
+      <!-- Service Card 8 -->
+      <div class="col-6 col-md-3">
+        <div class="card service-card h-100">
+          <a href="{% url 'online_therapy' %}">
+          <img src="{% static 'images/s5.png' %}" class="card-img-top" alt="Service">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= TESTIMONIALS SECTION ================= -->
+<section class="testimonials-section">
+  <div class="testimonials-header">
+    <h4>Testimonials</h4>
+    <h2>What Our Clients Says</h2>
+    <div class="testimonial-avatar">
+      <img src="{% static 'images/th1.png' %}" alt="Customer" class="active">
+      <img src="{% static 'images/th2.png' %}" alt="Customer">
+      <img src="{% static 'images/th3.png' %}" alt="Customer">
+      <img src="{% static 'images/th4.png' %}" alt="Customer">
+    </div>
+  </div>
+
+  <div class="testimonials-slider">
+    <div class="testimonial active">
+      <p>"This service has truly changed my life. The support was amazing"<br>
+      - Emily Johnson</p>
+    </div>
+    <div class="testimonial">
+      <p>"I felt heard and supported every step of the way. Highly recommended."<br>
+      - Michael Brown</p>
+    </div>
+    <div class="testimonial">
+      <p>"Their approach is so comforting. I’m grateful for the positive changes."<br>
+      - Sarah Lee</p>
+    </div>
+    <div class="testimonial">
+      <p>"A wonderful team that goes above and beyond for their clients."<br>
+      - David Wilson</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <button class="testi-prev">&#10094;</button>
+  <button class="testi-next">&#10095;</button>
+
+  <!-- Progress bar -->
+  <div class="testi-indicators">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+
+<!-- ================= OUR TEAM SECTION ================= -->
+<section class="team-section">
+  <div class="team-header">
+    <div>
+    <h5>Meet Our Therapist</h5>
+    <h2>Our Team</h2>
+    </div>
+    <div class="team-nav">
+      <button class="team-prev">&#8592;</button>
+      <button class="team-next">&#8594;</button>
+    </div>
+  </div>
+
+  <div class="team-slider">
+    <!-- First 4 -->
+    <div class="team-card">
+      <img src="{% static 'images/th1.png' %}" alt="JansiMerry">
+      <h3>JansiMerry</h3>
+      <p>Clinical Director / Psychologist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th2.png' %}" alt="Rizza">
+      <h3>Rizza</h3>
+      <p>Psychologist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th3.png' %}" alt="John Smith">
+      <h3>John Smith</h3>
+      <p>Clinical Director / Psychologist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th4.png' %}" alt="Brady John">
+      <h3>Brady John</h3>
+      <p>Psychologist</p>
+    </div>
+
+    <!-- Next 4 -->
+    <div class="team-card">
+      <img src="{% static 'images/th2.png' %}" alt="Alice Brown">
+      <h3>Alice Brown</h3>
+      <p>Therapist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th1.png' %}" alt="David Lee">
+      <h3>David Lee</h3>
+      <p>Psychologist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th3.png' %}" alt="Sarah White">
+      <h3>Sarah White</h3>
+      <p>Therapist</p>
+    </div>
+    <div class="team-card">
+      <img src="{% static 'images/th4.png' %}" alt="Kevin Mark">
+      <h3>Kevin Mark</h3>
+      <p>Clinical Psychologist</p>
+    </div>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="team-indicators">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+
+
+<!-- From the Blog Section -->
+<section class="blog-section">
+  <p class="blog-subtitle">From the Blog</p>
+  <h2 class="blog-title">Latest Articles</h2>
+
+  <div class="blog-cards">
+    <!-- Card 1 -->
+    <div class="blog-card">
+      <img src="{% static 'images/blog1.jpg' %}" alt="Blog 1">
+      <div class="blog-content">
+        <p class="blog-date">News | April 21 2025</p>
+        <h3>"Therapy Isn’t Just for<br> Crisis — Here’s Why It Matters Every Day"</h3>
+        <a href="{% url 'about' %}" class="read-more">Read more</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="blog-card">
+      <img src="{% static 'images/blog2.jpeg' %}" alt="Blog 2">
+      <div class="blog-content">
+        <p class="blog-date">News | April 14 2025</p>
+        <h3>"Can Online Therapy Be as Effective? Here’s What Research Says"</h3>
+        <a href="{% url 'about' %}" class="read-more">Read more</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="blog-card">
+      <img src="{% static 'images/blog3.jpg' %}" alt="Blog 3">
+      <div class="blog-content">
+        <p class="blog-date">News | April 02 2025</p>
+        <h3>"Breaking the Stigma: Why Seeing a Therapist Is a Strength"</h3>
+        <a href="{% url 'about' %}" class="read-more">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQs Section -->
+<section class="faq-section">
+  <h2 class="faq-title">FAQs</h2>
+
+  <div class="faq">
+    <div class="faq-question active">
+      <span>1. How do I know if I need therapy?</span>
+      <span class="toggle">−</span>
+    </div>
+    <div class="faq-answer open">
+      <p>If you're feeling overwhelmed, anxious, low, or stuck—or simply want to better understand yourself—therapy can
+        help. You don’t need a crisis to benefit from mental health support.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <div class="faq-question">
+      <span>2. What is mental wellness?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="faq-answer">
+      <p>Mental wellness means maintaining emotional balance and resilience to handle stress and life challenges.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <div class="faq-question">
+      <span>3. What types of therapy do you offer?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="faq-answer">
+      <p>We offer individual therapy, group sessions, and online therapy to meet different needs and preferences.</p>
+    </div>
+  </div>
+
+  <div class="faq">
+    <div class="faq-question">
+      <span>4. What can I expect in a therapy session?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="faq-answer">
+      <p>You can expect a safe, non-judgmental space to talk, explore challenges, and work toward positive change.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- JS -->
+<script src="{% static 'js/testimonials_team.js' %}"></script>
+
+
+
+<script>
+
+  document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+      const parent = q.parentElement;
+      const answer = parent.querySelector('.faq-answer');
+      const toggle = q.querySelector('.toggle');
+
+      if (answer.classList.contains('open')) {
+        answer.classList.remove('open');
+        toggle.textContent = '+';
+      } else {
+        document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+        document.querySelectorAll('.toggle').forEach(t => t.textContent = '+');
+
+        answer.classList.add('open');
+        toggle.textContent = '−';
+      }
+    });
+  });
+
+</script>
+{% endblock %}
